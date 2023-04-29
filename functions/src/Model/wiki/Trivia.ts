@@ -1,14 +1,15 @@
 import Answer from "./Answer";
 
 class Trivia {
-    public id: string;
+
     public question: string;
     public answers: Answer[];
     public topicID: String;
     public isDaily: boolean;
+    id: string | undefined;
 
-    constructor(id: string, question: string, answers: Answer[], topicID: string, isDaily: boolean) {
-        this.id = id;
+    constructor( question: string, answers: Answer[], topicID: string, isDaily: boolean) {
+
         this.question = question;
         this.answers = answers;
         this.topicID = topicID;
