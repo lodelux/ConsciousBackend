@@ -43,13 +43,15 @@ export const submitTriviaAnswer = functions.https.onRequest(async (req, res) => 
         }
 
         if (trivia.answers[answerIndex].isCorrect) {
-            res.json({correct: true});
-        } else {
-            res.json({correct: false, comment: trivia.answers[answerIndex].comment});
+            //    TODO: add points to user
         }
+        res.json(
+            {
+                correctAnswerIndex: trivia.answers.findIndex((answer: any) => answer.isCorrect),
+                comment: trivia.answers[answerIndex].comment
+            }
+        );
     } catch (e: any) {
         res.status(400).json(`Error: ${e.message}`);
     }
 });
-
-"IEteGX41LacfTcoExMca"
