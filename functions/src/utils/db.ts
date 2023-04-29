@@ -1,9 +1,9 @@
 import {firestore} from "firebase-admin";
 import * as admin from "firebase-admin";
 import FirestoreDataConverter = firestore.FirestoreDataConverter;
-import Article from "../Model/wiki/Article";
-import Topic from "../Model/wiki/Topic";
-import Trivia from "../Model/wiki/Trivia";
+import Article from "../Model/Article";
+import Topic from "../Model/Topic";
+import Trivia from "../Model/Trivia";
 
 admin.initializeApp();
 

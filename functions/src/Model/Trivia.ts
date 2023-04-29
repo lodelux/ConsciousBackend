@@ -6,7 +6,6 @@ class Trivia {
     public answers: Answer[];
     public topicID: String;
     public isDaily: boolean;
-    id: string | undefined;
 
     constructor( question: string, answers: Answer[], topicID: string, isDaily: boolean) {
 
